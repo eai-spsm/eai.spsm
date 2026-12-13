@@ -1,5 +1,9 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/docs(\\.html)?", "destination": "https://learnc0de.vercel.app/" },
+    { "source": "/tools(\\.html)?", "destination": "https://learnc0de.vercel.app/tools" }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
