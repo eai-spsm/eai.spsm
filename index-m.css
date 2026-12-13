@@ -1389,6 +1389,7 @@ html.flow body.sub #s1.sec.dark{height:100vh!important;height:100svh!important;m
 .mf2 .mf-sub{display:flex;flex-wrap:wrap;gap:.25rem 1.3rem;padding:.3rem 0 .9rem}
 .mf2 .mf-sub a{font-size:14px;color:var(--ink)}
 .mf2 .mf-sub a:hover,.mf2 .mf-sub a.cur{color:var(--navy);text-decoration:underline;text-underline-offset:4px}
+.mf2 .mf-sub small{flex-basis:100%;font-size:12px;font-weight:400;color:var(--w5)}
 .mf2 .mf-ic{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--w2)}
 .mf2 .mf-ic a{width:44px;height:44px;border-radius:50%;background:var(--w1);display:grid;place-items:center;transition:background .2s}
 .mf2 .mf-ic a .ic{width:18px;height:18px;opacity:1}
