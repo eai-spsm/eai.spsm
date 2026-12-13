@@ -10,6 +10,14 @@
 <link rel="preload" href="assets/fonts/lineseedsansth_rg.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="index.css" media="(min-width:601px)">
 <link rel="stylesheet" href="index-m.css" media="(max-width:600px)">
+<!-- ponytail: about-only deco, kept in-page instead of duplicating into index.css + index-m.css -->
+<style>
+.abh-plain::before{opacity:.75}
+.asc{width:100%;margin-top:2.4rem;text-align:left}
+.asc .gp-c:hover{background:none}
+#s3,#s3>.wrap{position:relative}
+#s3::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,var(--w3) 1px,transparent 1.4px) 0 0/22px 22px;-webkit-mask:linear-gradient(90deg,transparent,#000 50%,transparent);mask:linear-gradient(90deg,transparent,#000 50%,transparent);opacity:.6}
+</style>
 </head>
 <body class="sub flow">
 
@@ -76,11 +84,31 @@
     <div class="wrap ah ah-left">
       <p class="ahlead"><b data-th="วิชาเอกวิศวกรรมปัญญาประดิษฐ์">Artificial Intelligence Engineering</b> <span data-th="มุ่งพัฒนาผู้เรียนเกี่ยวกับความรู้ กระบวนการคิด และทักษะทางด้านคอมพิวเตอร์ วิศวกรรมระบบอัตโนมัติ หุ่นยนต์ และปัญญาประดิษฐ์ รวมถึงการบูรณาการศาสตร์ทางด้านคณิตศาสตร์ วิทยาศาสตร์ และนำมาใช้ในการออกแบบ การเขียนโปรแกรมพัฒนา AI และซอฟต์แวร์ที่สามารถแก้ปัญหาในบริบทต่าง ๆ ทั้งภาคทฤษฎีและภาคปฏิบัติให้สอดคล้องกับความต้องการในระดับอุดมศึกษา">develops students in knowledge, thinking process, and skill in computing, automation engineering, robotics, and artificial intelligence, integrating mathematics and science into the design and programming of AI and software that solves problems in various contexts, in both theory and practice, to meet the needs of higher education.</span></p>
       <div class="ahb"><a class="pill solid" href="apply.html"><span data-th="ดูเกณฑ์การสมัคร">Application criteria</span><img class="ic" src="assets/ph/arrow-up-right.svg" alt=""></a><a class="pill" href="curriculum.html"><span data-th="ดูโครงสร้างหลักสูตร">View the curriculum</span><img class="ic" src="assets/ph/arrow-up-right.svg" alt=""></a></div>
+      <svg class="gp-defs" aria-hidden="true"><defs><pattern id="gpd" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".95" fill="#1a1a1a"/></pattern></defs></svg>
+      <div class="gal3 asc">
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><path class="ds" d="M70 40L150 30M70 40L150 60M70 40L150 90M70 40L150 120M70 75L150 30M70 75L150 60M70 75L150 90M70 75L150 120M70 110L150 30M70 110L150 60M70 110L150 90M70 110L150 120"/><path class="ds gp-mv" d="M150 30L230 75M150 60L230 75M150 90L230 75M150 120L230 75"/><circle cx="70" cy="40" r="10" fill="url(#gpd)"/><circle cx="70" cy="75" r="10" fill="url(#gpd)"/><circle cx="70" cy="110" r="10" fill="url(#gpd)"/><circle class="gp-up" style="--i:0" cx="150" cy="30" r="10" fill="url(#gpd)"/><circle class="gp-up" style="--i:1" cx="150" cy="60" r="10" fill="url(#gpd)"/><circle class="gp-up" style="--i:2" cx="150" cy="90" r="10" fill="url(#gpd)"/><circle class="gp-up" style="--i:3" cx="150" cy="120" r="10" fill="url(#gpd)"/><circle class="ds" cx="232" cy="75" r="18"/><circle class="gp-sh" cx="232" cy="75" r="11" fill="url(#gpd)"/></svg><span class="gp-t"><img class="ic" src="assets/ph/brain.svg" alt=""><b data-th="AI และแมชชีนเลิร์นนิง">AI &amp; machine learning</b></span><span class="gp-s" data-th="เทรนโมเดลที่แก้ปัญหาจริง">Train models that solve real problems</span></div>
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><path class="ds" d="M60 75Q150 5 240 75Q150 145 60 75Z"/><circle class="ds" cx="150" cy="75" r="32"/><circle class="gp-sh" cx="150" cy="75" r="20" fill="url(#gpd)"/><path class="ds" d="M40 30V18H58M242 18H260V30M260 120V132H242M58 132H40V120"/><line class="ds gp-mv" x1="40" y1="75" x2="260" y2="75"/></svg><span class="gp-t"><img class="ic" src="assets/ph/eye.svg" alt=""><b data-th="คอมพิวเตอร์วิทัศน์">Computer vision</b></span><span class="gp-s" data-th="สอนให้กล้องมองเห็น">Teach cameras to see</span></div>
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><line class="ds" x1="150" y1="30" x2="150" y2="18"/><circle class="gp-up" style="--i:0" cx="150" cy="13" r="5" fill="url(#gpd)"/><rect class="ds" x="110" y="30" width="80" height="56" rx="10"/><circle class="gp-sh" cx="133" cy="56" r="8" fill="url(#gpd)"/><circle class="gp-sh" cx="167" cy="56" r="8" fill="url(#gpd)"/><line class="ds" x1="138" y1="74" x2="162" y2="74"/><rect x="120" y="92" width="60" height="36" rx="4" fill="url(#gpd)"/><path class="ds" d="M120 100L92 120M180 100L208 120"/><line class="ds gp-mv" x1="50" y1="136" x2="250" y2="136"/></svg><span class="gp-t"><img class="ic" src="assets/ph/robot.svg" alt=""><b data-th="หุ่นยนต์">Robotics</b></span><span class="gp-s" data-th="ออกแบบและควบคุมเครื่องจักร">Design and control machines</span></div>
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><rect class="ds" x="110" y="35" width="80" height="80" rx="6"/><rect class="gp-sh" x="126" y="51" width="48" height="48" rx="3" fill="url(#gpd)"/><path class="ds" d="M126 35V20M142 35V20M158 35V20M174 35V20M126 115V130M142 115V130M158 115V130M174 115V130M110 51H95M110 67H95M110 83H95M110 99H95M190 51H205M190 67H205M190 83H205"/><path class="ds gp-mv" d="M190 99H240V130H270"/><rect x="262" y="124" width="12" height="12" rx="2" fill="url(#gpd)"/></svg><span class="gp-t"><img class="ic" src="assets/ph/circuitry.svg" alt=""><b data-th="ระบบฝังตัว">Embedded systems</b></span><span class="gp-s" data-th="AI บนอุปกรณ์เล็ก">AI on small devices</span></div>
+      </div>
     </div>
   </section>
 
   <section class="sec fbody" id="s2">
     <div class="wrap abpic"><picture><source media="(max-width:600px)" srcset="assets/img/pic%20banner/about1-sm.webp"><img src="assets/img/pic%20banner/about1.webp" alt="" loading="lazy" width="1920" height="1280"></picture></div>
+  </section>
+
+  <!-- why EAI: 4 reasons, every fact taken from elsewhere on the site -->
+  <section class="sec fbody" id="s5">
+    <div class="wrap abw">
+      <div class="lhead"><div><h2 data-th="ทำไมต้อง EAI">Why EAI</h2><p class="lead" data-th="สี่เหตุผลที่นักเรียนเลือกวิชาเอกนี้">Four reasons students pick this major.</p></div></div>
+      <div class="gal3 asc">
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><defs><pattern id="sq25" x="95" y="18" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="16" height="16" rx="2" fill="url(#gpd)"/></pattern></defs><rect x="95" y="18" width="110" height="110" fill="url(#sq25)"/><rect class="ds gp-sh" x="135" y="58" width="24" height="24" rx="4"/></svg><span class="gp-t"><img class="ic" src="assets/ph/users.svg" alt=""><b data-th="ห้องเล็ก">A small class</b></span><span class="gp-s" data-th="รับเพียง 25 คนต่อรุ่น">Only 25 students per generation</span></div>
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><path class="ds gp-mv" d="M100 76Q100 30 150 30T200 76"/><circle class="gp-sh" cx="150" cy="30" r="7" fill="url(#gpd)"/><rect class="ds" x="70" y="76" width="160" height="54" rx="4"/><rect x="82" y="86" width="136" height="4" fill="url(#gpd)"/><rect x="82" y="116" width="136" height="4" fill="url(#gpd)"/><rect x="128" y="96" width="44" height="14" rx="2" fill="url(#gpd)"/></svg><span class="gp-t"><img class="ic" src="assets/ph/circuitry.svg" alt=""><b data-th="เรียนด้วยการลงมือสร้าง">Learn by building</b></span><span class="gp-s" data-th="ทุกคนทำโครงงานและนำเสนอในนิทรรศการก่อนจบ">Everyone builds a project and shows it at an exhibition</span></div>
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><path class="ds gp-mv" d="M52 116Q90 60 140 92T236 62"/><circle cx="52" cy="116" r="7" fill="url(#gpd)"/><circle class="gp-up" style="--i:0" cx="140" cy="92" r="6" fill="url(#gpd)"/><path class="ds" d="M222 62L248 22L274 62ZM240 62L248 48L256 62"/><path d="M248 30L268 60H256L248 46Z" fill="url(#gpd)"/></svg><span class="gp-t"><img class="ic" src="assets/ph/compass.svg" alt=""><b data-th="เรียนนอกห้องเรียน">Beyond the classroom</b></span><span class="gp-s" data-th="ทัศนศึกษา 3–5 ครั้งต่อปี และค่ายวิชาเอก 3 วัน 2 คืน">3&ndash;5 field trips a year and a 3-day major camp</span></div>
+        <div class="gp-c"><svg viewBox="0 0 300 150" aria-hidden="true"><path class="ds" d="M60 18V128H250"/><rect x="76" y="106" width="20" height="20" fill="url(#gpd)"/><rect x="106" y="90" width="20" height="36" fill="url(#gpd)"/><rect x="136" y="74" width="20" height="52" fill="url(#gpd)"/><rect x="166" y="56" width="20" height="70" fill="url(#gpd)"/><rect class="gp-up" style="--i:0" x="196" y="36" width="20" height="90" fill="url(#gpd)"/><path class="gp-sh" d="M232 14L236 25L248 25L238 32L242 44L232 37L222 44L226 32L216 25L228 25Z" fill="url(#gpd)"/></svg><span class="gp-t"><img class="ic" src="assets/ph/trophy.svg" alt=""><b data-th="ผลลัพธ์ที่พิสูจน์แล้ว">Proven results</b></span><span class="gp-s" data-th="ศิษย์เก่ากว่า 72% เข้าผ่าน TCAS รอบ 1 และมีผลงานแข่งขัน 15 รายการ">72%+ of alumni get in through TCAS Round 1, with 15 contests on record</span></div>
+      </div>
+    </div>
   </section>
 
   <!-- core objective -->
